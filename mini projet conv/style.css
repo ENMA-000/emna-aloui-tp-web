@@ -1,0 +1,92 @@
+:root {
+  --texte: #0b1d33;
+  --doux: #5a6b7d;
+  --nuit: #0b2545;
+  --accent: #14b8b0;
+  --accent-fonce: #0a7a75;
+  --bordure: #d3e0ea;
+  --rouge: #c62828;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+  color: var(--texte);
+  background: linear-gradient(160deg, var(--nuit), #12467c);
+}
+
+.app {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+h1 { margin: 0 0 1.5rem; text-align: center; color: var(--nuit); }
+
+.champ { margin-bottom: 1rem; flex: 1; min-width: 0; }
+label { display: block; margin-bottom: 0.3rem; font-weight: 700; }
+
+input,
+select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  color: var(--texte);
+  background: #fff;
+  border: 2px solid var(--bordure);
+  border-radius: 10px;
+}
+input:focus,
+select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(20, 184, 176, 0.2); }
+input.invalide { border-color: var(--rouge); }
+
+.erreur { min-height: 1.4rem; margin: 0.3rem 0 0; color: var(--rouge); font-size: 0.9rem; font-weight: 600; }
+
+/* Ligne : De  ⇄  Vers */
+.ligne-unites { display: flex; align-items: flex-end; gap: 0.6rem; }
+.ligne-unites .champ { margin-bottom: 0; }
+
+.inverser {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--nuit);
+  background: var(--accent);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.inverser:hover { transform: rotate(180deg); }
+.inverser:focus-visible { outline: 3px solid var(--nuit); outline-offset: 2px; }
+
+/* Résultat */
+.resultat {
+  margin-top: 1.8rem;
+  padding: 1.2rem;
+  text-align: center;
+  background: #e7f0f6;
+  border-left: 5px solid var(--accent);
+  border-radius: 12px;
+}
+.resultat-titre { margin: 0; color: var(--doux); font-size: 0.9rem; }
+.resultat-valeur { margin: 0.3rem 0; font-size: 1.9rem; font-weight: 800; color: var(--nuit); word-break: break-word; }
+.resultat-detail { margin: 0; color: var(--accent-fonce); font-weight: 600; }
+
+.note { min-height: 1.2rem; margin: 1rem 0 0; font-size: 0.85rem; color: var(--doux); font-style: italic; }
+
+@media (max-width: 480px) {
+  .app { padding: 1.4rem 1.1rem; }
+  .ligne-unites { flex-direction: column; align-items: stretch; }
+  .ligne-unites .champ { margin-bottom: 0.6rem; }
+  .inverser { align-self: center; margin: 0.2rem 0; }
+}

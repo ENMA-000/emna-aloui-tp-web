@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emna Aloui – CV &amp; Portfolio</title>
+  <meta name="description" content="CV en ligne d'Emna Aloui, étudiante en L2 E-business à l'ESEN.">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="entete">
+    <nav class="conteneur nav-barre" aria-label="Navigation principale">
+      <a href="#accueil" class="logo">Emna<span>.</span></a>
+
+      <ul class="menu" id="menu">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="outils">
+        <button class="btn-theme" id="btn-theme" type="button" aria-label="Activer le mode sombre">
+          <span aria-hidden="true" id="icone-theme">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ========== EN-TÊTE / PRÉSENTATION ========== -->
+    <section class="hero" id="accueil">
+      <div class="conteneur hero-grille">
+        <div class="hero-texte">
+          <p class="surtitre">Bonjour, je suis</p>
+          <h1>Emna Aloui</h1>
+          <p class="titre-poste">Étudiante en L2 E-business à l'ESEN</p>
+          <p class="presentation">
+            Je suis en deuxième année de licence en Business Computing à l'École Supérieure de l'Économie Numérique (La Manouba).
+            J'aime relier le numérique et le monde de l'entreprise, et je construis mes premiers sites web.
+          </p>
+          <div class="actions">
+            <a href="#projets" class="btn">Voir mes projets</a>
+            <a href="#contact" class="btn btn-contour">Me contacter</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="téléchargements/emna.jpg" alt="Portrait d'Emna Aloui" width="360" height="450">
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FORMATION ========== -->
+    <section class="section" id="formation">
+      <div class="conteneur">
+        <h2 class="titre-section">Formation</h2>
+        <ol class="chronologie">
+          <li class="etape">
+            <span class="date">2025 – aujourd'hui</span>
+            <h3>Licence en Business Computing (E-business)</h3>
+            <p class="lieu">ESEN – École Supérieure de l'Économie Numérique, La Manouba</p>
+            <p>Actuellement en deuxième année (L2). Cours de programmation web, bases de données SQL, gestion et économie numérique.</p>
+          </li>
+          <li class="etape">
+            <span class="date">2025</span>
+            <h3>Baccalauréat – Économie et Gestion</h3>
+            <p class="lieu">Lycée 20 Mars, Ourdia</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== EXPÉRIENCES / STAGES ========== -->
+    <section class="section section-alt" id="experiences">
+      <div class="conteneur">
+        <h2 class="titre-section">Expériences &amp; stages</h2>
+        <div class="note-vide">
+          <p class="note-titre"><span aria-hidden="true">🔎</span> Pas encore de stage à ce jour</p>
+          <p>Je suis en deuxième année de licence et j'aimerais effectuer un premier stage en développement web ou en e-business. Si vous avez une opportunité, <a href="#contact">contactez-moi</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COMPÉTENCES ========== -->
+    <section class="section" id="competences">
+      <div class="conteneur">
+        <h2 class="titre-section">Compétences</h2>
+        <ul class="competences">
+          <li class="competence">
+            <div class="competence-tete"><span>HTML</span><span class="pourcent">80 %</span></div>
+            <div class="barre" role="progressbar" aria-label="HTML" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><div class="remplissage" data-niveau="80"></div></div>
+          </li>
+          <li class="competence">
+            <div class="competence-tete"><span>CSS</span><span class="pourcent">60 %</span></div>
+            <div class="barre" role="progressbar" aria-label="CSS" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><div class="remplissage" data-niveau="60"></div></div>
+          </li>
+          <li class="competence">
+            <div class="competence-tete"><span>SQL</span><span class="pourcent">70 %</span></div>
+            <div class="barre" role="progressbar" aria-label="SQL" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70"><div class="remplissage" data-niveau="70"></div></div>
+          </li>
+          <li class="competence">
+            <div class="competence-tete"><span>Anglais</span><span class="pourcent">90 %</span></div>
+            <div class="barre" role="progressbar" aria-label="Anglais" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><div class="remplissage" data-niveau="90"></div></div>
+          </li>
+        </ul>
+        <!-- Pour ajouter une compétence : copiez un <li class="competence"> et changez le nom et le niveau (aria-valuenow, data-niveau, texte en %). -->
+      </div>
+    </section>
+
+    <!-- ========== PROJETS ========== -->
+    <section class="section section-alt" id="projets">
+      <div class="conteneur">
+        <h2 class="titre-section">Projets</h2>
+        <div class="grille-projets">
+          <article class="projet">
+            <div class="projet-icone" aria-hidden="true">🍽️</div>
+            <h3>Site d'un restaurant</h3>
+            <p>Site vitrine avec menu responsive, carte des plats en CSS Grid et formulaire de réservation validé en JavaScript (projet de TP Programmation Web, ESEN).</p>
+            <ul class="etiquettes"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+          <article class="projet">
+            <div class="projet-icone" aria-hidden="true">🤝</div>
+            <h3>Plateforme de rencontre de binômes PFE</h3>
+            <p>Plateforme web qui aide les étudiants à trouver un binôme pour leur projet de fin d'études (PFE).</p>
+            <ul class="etiquettes"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+          <article class="projet">
+            <div class="projet-icone" aria-hidden="true">📐</div>
+            <h3>Conception de la plateforme PFE</h3>
+            <p>Conception complète de la plateforme de binômes, réalisée avec draw.io : l'ensemble des diagrammes de conception.</p>
+            <ul class="etiquettes"><li>Conception</li><li>draw.io</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+      <div class="conteneur">
+        <h2 class="titre-section">Contact</h2>
+        <div class="grille-contact">
+
+          <div class="infos-contact">
+            <p>Une question, une opportunité de stage, un projet à partager ? Écrivez-moi, je réponds avec plaisir.</p>
+            <ul>
+              <li><span aria-hidden="true">✉️</span> <a href="mailto:emna.aloui@esen.tn">emna.aloui@esen.tn</a></li>
+              <li><span aria-hidden="true">📞</span> <a href="tel:+21600000000">+216 00 000 000</a></li>
+              <li><span aria-hidden="true">📍</span> Tunis, Tunisie</li>
+            </ul>
+          </div>
+
+          <form class="formulaire" id="form-contact" novalidate>
+            <div class="champ">
+              <label for="nom">Nom</label>
+              <input type="text" id="nom" name="nom" autocomplete="name" aria-describedby="err-nom">
+              <p class="message-erreur" id="err-nom" role="alert"></p>
+            </div>
+            <div class="champ">
+              <label for="email">Adresse e-mail</label>
+              <input type="email" id="email" name="email" autocomplete="email" aria-describedby="err-email">
+              <p class="message-erreur" id="err-email" role="alert"></p>
+            </div>
+            <div class="champ">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" aria-describedby="err-message"></textarea>
+              <p class="message-erreur" id="err-message" role="alert"></p>
+            </div>
+            <button type="submit" class="btn">Envoyer le message</button>
+            <p class="confirmation" id="confirmation" role="status"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p>© <span id="annee">2026</span> Emna Aloui – CV réalisé en HTML, CSS et JavaScript (projet ESEN).</p>
+    </div>
+  </footer>
+
+  <button class="retour-haut" id="retour-haut" type="button" aria-label="Retour en haut de la page">↑</button>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="app">
+    <h1>Ma To-Do List</h1>
+
+    <!-- Ajout d'une tâche -->
+    <form id="form-ajout" class="form-ajout" novalidate>
+      <label for="saisie" class="cache">Nouvelle tâche</label>
+      <input type="text" id="saisie" placeholder="Que faut-il faire ?" autocomplete="off">
+      <button type="submit" class="btn">Ajouter</button>
+    </form>
+    <p id="erreur" class="erreur" role="alert"></p>
+
+    <!-- Filtres -->
+    <div class="filtres" role="group" aria-label="Filtrer les tâches">
+      <button type="button" class="filtre actif" data-filtre="toutes" aria-pressed="true">Toutes</button>
+      <button type="button" class="filtre" data-filtre="actives" aria-pressed="false">Actives</button>
+      <button type="button" class="filtre" data-filtre="terminees" aria-pressed="false">Terminées</button>
+    </div>
+
+    <!-- Liste des tâches -->
+    <ul id="liste" class="liste"></ul>
+    <p id="vide" class="vide" hidden>Aucune tâche à afficher.</p>
+
+    <!-- Compteur -->
+    <p id="compteur" class="compteur" aria-live="polite"></p>
+  </main>
+
+</body>
+</html>

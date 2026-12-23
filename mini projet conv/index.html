@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="app">
+    <h1>Convertisseur</h1>
+
+    <form id="form" novalidate>
+
+      <div class="champ">
+        <label for="categorie">Catégorie</label>
+        <select id="categorie"></select>
+      </div>
+
+      <div class="champ">
+        <label for="valeur">Valeur à convertir</label>
+        <input type="text" id="valeur" value="1" inputmode="decimal" autocomplete="off" aria-describedby="erreur">
+        <p id="erreur" class="erreur" role="alert"></p>
+      </div>
+
+      <div class="ligne-unites">
+        <div class="champ">
+          <label for="depart">De</label>
+          <select id="depart"></select>
+        </div>
+
+        <button type="button" id="inverser" class="inverser" aria-label="Inverser les deux unités">⇄</button>
+
+        <div class="champ">
+          <label for="arrivee">Vers</label>
+          <select id="arrivee"></select>
+        </div>
+      </div>
+
+    </form>
+
+    <!-- Résultat mis à jour automatiquement -->
+    <section class="resultat" aria-live="polite">
+      <p class="resultat-titre">Résultat</p>
+      <p id="resultat" class="resultat-valeur">—</p>
+      <p id="detail" class="resultat-detail"></p>
+    </section>
+
+    <p id="note" class="note"></p>
+  </main>
+
+</body>
+</html>

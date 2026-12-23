@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dar Zitouna – Restaurant tunisien traditionnel</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="entete">
+  <nav class="conteneur nav-barre" aria-label="Navigation principale">
+    <a href="#accueil" class="logo">Dar <span>Zitouna</span></a>
+    <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#carte">La carte</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#reservation">Réservation</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- ACCUEIL -->
+  <section class="hero" id="accueil">
+    <div class="conteneur">
+      <div class="hero-contenu">
+        <span class="surtitre">Cuisine tunisienne depuis 1987</span>
+        <h1>Les saveurs de la Méditerranée, comme à la maison</h1>
+        <p>Dans une maison de la médina aux murs blancs et aux portes bleues, découvrez une cuisine généreuse, mijotée lentement.</p>
+        <div class="actions">
+          <a href="#reservation" class="btn">Réserver une table</a>
+          <a href="#carte" class="btn btn-contour">Voir la carte</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARTE -->
+  <section class="section section-alt" id="carte">
+    <div class="conteneur">
+      <div class="titre-section">
+        <h2>La carte</h2>
+        <p>Cuisine du jour, prix en dinars tunisiens (DT)</p>
+      </div>
+      <div class="filtres" role="group" aria-label="Filtrer par catégorie">
+        <button class="filtre actif" data-categorie="tous">Tout</button>
+        <button class="filtre" data-categorie="entrees">Entrées</button>
+        <button class="filtre" data-categorie="plats">Plats</button>
+        <button class="filtre" data-categorie="desserts">Desserts &amp; boissons</button>
+      </div>
+      <div class="grille-plats">
+        <article class="plat" data-categorie="entrees">
+          <div class="photo"><span class="emoji" role="img" aria-label="Brik">🥟</span></div>
+          <div class="corps"><span class="categorie">Entrée</span><h3>Brik à l'œuf</h3><p>Feuille croustillante, thon, câpres, persil et œuf coulant.</p><span class="prix">6,500 DT</span></div>
+        </article>
+        <article class="plat" data-categorie="entrees">
+          <div class="photo"><span class="emoji" role="img" aria-label="Salade">🥗</span></div>
+          <div class="corps"><span class="categorie">Entrée</span><h3>Salade méchouia</h3><p>Poivrons et tomates grillés, ail, huile d'olive, œuf dur.</p><span class="prix">7,000 DT</span></div>
+        </article>
+        <article class="plat" data-categorie="plats">
+          <div class="photo"><span class="emoji" role="img" aria-label="Couscous">🍲</span></div>
+          <div class="corps"><span class="categorie">Plat</span><h3>Couscous à l'agneau</h3><p>Semoule fine, agneau fondant, légumes, pois chiches et harissa.</p><span class="prix">24,000 DT</span></div>
+        </article>
+        <article class="plat" data-categorie="plats">
+          <div class="photo"><span class="emoji" role="img" aria-label="Ojja">🍳</span></div>
+          <div class="corps"><span class="categorie">Plat</span><h3>Ojja merguez</h3><p>Sauce tomate pimentée, merguez grillées et œufs pochés.</p><span class="prix">16,500 DT</span></div>
+        </article>
+        <article class="plat" data-categorie="plats">
+          <div class="photo"><span class="emoji" role="img" aria-label="Poisson">🐟</span></div>
+          <div class="corps"><span class="categorie">Plat</span><h3>Poisson grillé du jour</h3><p>Pêche du matin, citron, salade méchouia.</p><span class="prix">28,000 DT</span></div>
+        </article>
+        <article class="plat" data-categorie="plats">
+          <div class="photo"><span class="emoji" role="img" aria-label="Tajine">🥘</span></div>
+          <div class="corps"><span class="categorie">Plat</span><h3>Tajine malsouka</h3><p>Gratin de poulet, fromage et persil entre des feuilles de malsouka.</p><span class="prix">18,000 DT</span></div>
+        </article>
+        <article class="plat" data-categorie="desserts">
+          <div class="photo"><span class="emoji" role="img" aria-label="Makroud">🍯</span></div>
+          <div class="corps"><span class="categorie">Dessert</span><h3>Makroud au miel</h3><p>Losanges de semoule fourrés aux dattes, nappés de miel.</p><span class="prix">5,000 DT</span></div>
+        </article>
+        <article class="plat" data-categorie="desserts">
+          <div class="photo"><span class="emoji" role="img" aria-label="Thé">🍵</span></div>
+          <div class="corps"><span class="categorie">Boisson</span><h3>Thé à la menthe &amp; pignons</h3><p>Thé vert à la menthe fraîche, servi avec des pignons de pin.</p><span class="prix">4,500 DT</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section class="section" id="apropos">
+    <div class="conteneur">
+      <div class="deux-col">
+        <div class="visuel" role="img" aria-label="Maison de la médina">🏛️</div>
+        <div>
+          <h2>Notre histoire</h2>
+          <p>Dar Zitouna est née en 1987 dans une ancienne maison de Sidi Bou Saïd, sous les arcades blanches et les portes bleues. Notre fondatrice, Khadija, y cuisinait pour ses voisins avant d'ouvrir la porte à tous.</p>
+          <p>Aujourd'hui, ses petits-enfants perpétuent la tradition : on y roule encore le couscous à la main et l'on sert le thé à la menthe en fin de repas.</p>
+        </div>
+      </div>
+      <div class="valeurs">
+        <article class="bloc"><div class="icone" aria-hidden="true">🌿</div><h3>Fraîcheur</h3><p>Des produits achetés chaque matin chez les producteurs locaux.</p></article>
+        <article class="bloc"><div class="icone" aria-hidden="true">🤝</div><h3>Hospitalité</h3><p>Chaque client est reçu comme un invité de la famille.</p></article>
+        <article class="bloc"><div class="icone" aria-hidden="true">🏺</div><h3>Tradition</h3><p>Des recettes authentiques, sans raccourci.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RÉSERVATION -->
+  <section class="section section-alt" id="reservation">
+    <div class="conteneur">
+      <div class="titre-section">
+        <h2>Réserver une table</h2>
+        <p>Nous vous attendons avec plaisir</p>
+      </div>
+      <div class="grille-resa">
+        <form class="formulaire" id="form-reservation" novalidate>
+          <div class="champ">
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" placeholder="Ex. Amine Ben Salah" autocomplete="name">
+            <div class="message-erreur" role="alert"></div>
+          </div>
+          <div class="ligne-2">
+            <div class="champ">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date">
+              <div class="message-erreur" role="alert"></div>
+            </div>
+            <div class="champ">
+              <label for="personnes">Nombre de personnes</label>
+              <input type="number" id="personnes" name="personnes" min="1" max="12" placeholder="Ex. 4">
+              <div class="message-erreur" role="alert"></div>
+            </div>
+          </div>
+          <div class="champ">
+            <label for="remarque">Remarque (facultatif)</label>
+            <textarea id="remarque" name="remarque" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn">Envoyer la demande</button>
+          <div class="confirmation" id="confirmation" role="status"></div>
+        </form>
+        <aside class="carte-contact">
+          <h3>Nous contacter</h3>
+          <ul>
+            <li>📍 12 Rue de la Médina, Sidi Bou Saïd, Tunis</li>
+            <li>📞 <a href="tel:+21671000000">+216 71 000 000</a></li>
+            <li>✉️ <a href="mailto:contact@darzitouna.tn">contact@darzitouna.tn</a></li>
+          </ul>
+          <p>Fermé le lundi. Groupe de plus de 12 personnes : appelez-nous.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied-grille">
+      <div>
+        <h3>Dar Zitouna</h3>
+        <p>Restaurant tunisien traditionnel.<br>Cuisine maison, produits frais.</p>
+      </div>
+      <div>
+        <h3>Horaires</h3>
+        <ul class="horaires">
+          <li><span>Mardi – Vendredi</span><span>12h – 15h / 19h – 23h</span></li>
+          <li><span>Samedi – Dimanche</span><span>12h – 23h30</span></li>
+          <li><span>Lundi</span><span>Fermé</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>📍 12 Rue de la Médina, Sidi Bou Saïd, Tunis</li>
+          <li>📞 <a href="tel:+21671000000">+216 71 000 000</a></li>
+          <li>✉️ <a href="mailto:contact@darzitouna.tn">contact@darzitouna.tn</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© <span id="annee">2026</span> Dar Zitouna – Projet pédagogique ESEN.</p>
+  </div>
+</footer>
+
+</body>
+</html>
